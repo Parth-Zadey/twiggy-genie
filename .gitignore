@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+*.db
+*.db-journal
+*.sqlite*
+__pycache__/
+.pytest_cache/
+.venv/
+node_modules/
+dist/
+*.pyc
+
+# Salesforce local files
+.sf/
+.sfdx/
